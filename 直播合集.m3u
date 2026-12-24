@@ -1,9 +1,7 @@
-#EXTM3U
-# 家庭电视 · 合并版源表（79 台）
-# 揭阳广电云端（腾讯云函数 URL，随时在线）：
-#   电视 http://1301719353-58zdhbq2d7.ap-guangzhou.tencentscf.com/tv.m3u
-#   广播 http://1301719353-58zdhbq2d7.ap-guangzhou.tencentscf.com/radio.m3u
-
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+# 家庭电视 · 合并版源表（88 条） | 2026-12-24 夜重测港澳台
+# 港澳台 21 条线路全部抽帧验过台标；易卡组 8 条码率吃紧，自己看着点
+# 揭阳广电云端（腾讯云函数）：http://1301719353-58zdhbq2d7.ap-guangzhou.tencentscf.com/tv.m3u
 #EXTINF:-1 tvg-name="揭阳综合频道" group-title="揭阳广电",揭阳综合频道
 http://192.168.10.38:8090/tv/index.m3u8
 #EXTINF:-1 tvg-name="揭阳综合广播" group-title="揭阳广电",揭阳综合广播
@@ -68,46 +66,64 @@ https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv
 #EXTINF:-1 tvg-name="汕尾新闻综合" group-title="广东",汕尾新闻综合
 https://iswtv.swrtv.com/live/xwzhpd.m3u8
-#EXTINF:-1 tvg-name="无线新闻" group-title="港澳台",无线新闻
+#EXTINF:-1 tvg-name="翡翠台 TVB Jade" group-title="港澳台",翡翠台 TVB Jade
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 tvg-name="无线新闻 TVB News" group-title="港澳台",无线新闻 TVB News
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 tvg-name="TVB Plus" group-title="港澳台",TVB Plus
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
-#EXTINF:-1 tvg-name="翡翠台" group-title="港澳台",翡翠台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
-#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="港澳台",凤凰卫视中文台
-http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="港澳台",凤凰卫视资讯台
-http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="港澳台",凤凰卫视香港台
-http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
-#EXTINF:-1 tvg-name="大立电视 Dali TV" group-title="港澳台",大立电视 Dali TV
-http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-name="Beautiful Life TV" group-title="港澳台",Beautiful Life TV
-https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w1866938246.m3u8
-#EXTINF:-1 tvg-name="民视新闻台 FTV News" group-title="港澳台",民视新闻台 FTV News
-http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
-#EXTINF:-1 tvg-name="台视新闻 HD TTV News" group-title="港澳台",台视新闻 HD TTV News
-http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
-#EXTINF:-1 tvg-name="TVBS 新闻台" group-title="港澳台",TVBS 新闻台
-http://38.64.72.148/hls/modn/list/4027/chunklist0.m3u8
-#EXTINF:-1 tvg-name="华视教育文化 HMTV" group-title="港澳台",华视教育文化 HMTV
-http://38.64.72.148/hls/modn/list/4025/chunklist0.m3u8
-#EXTINF:-1 tvg-name="中旺电视 ZWTV" group-title="港澳台",中旺电视 ZWTV
-http://38.64.72.148/hls/modn/list/4010/chunklist0.m3u8
-#EXTINF:-1 tvg-name="Pet Club TV 宠物" group-title="港澳台",Pet Club TV 宠物
-https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="TVBS-Asia 亚洲台" group-title="港澳台",TVBS-Asia 亚洲台
-http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-name="HISTORY 历史频道" group-title="港澳台",HISTORY 历史频道
-http://37.27.111.214:8080/live/27/hls.m3u8
-#EXTINF:-1 tvg-name="原民台 TITV" group-title="港澳台",原民台 TITV
-https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
-#EXTINF:-1 tvg-name="CNA 新加坡" group-title="港澳台",CNA 新加坡
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-name="TVB Plus" group-title="港澳台",TVB Plus
+https://cdn3.indevs.in/stream/tvb/tvbp/
 #EXTINF:-1 tvg-name="ViuTV" group-title="港澳台",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
-#EXTINF:-1 tvg-name="寰宇新闻" group-title="港澳台",寰宇新闻
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="港澳台",凤凰卫视中文台
+http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+#EXTINF:-1 tvg-name="凤凰卫视中文台" group-title="港澳台",凤凰卫视中文台
+http://l8221706.dpdns.org/fhx.php?id=fhzw
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="港澳台",凤凰卫视资讯台
+http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
+#EXTINF:-1 tvg-name="凤凰卫视资讯台" group-title="港澳台",凤凰卫视资讯台
+http://l8221706.dpdns.org/fhx.php?id=fhzx
+#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="港澳台",凤凰卫视香港台
+http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+#EXTINF:-1 tvg-name="凤凰卫视香港台" group-title="港澳台",凤凰卫视香港台
+http://l8221706.dpdns.org/fhx.php?id=fhhk
+#EXTINF:-1 tvg-name="TVB 星河" group-title="港澳台",TVB 星河
+https://cdn3.indevs.in/stream/live/tvbxh/
+#EXTINF:-1 tvg-name="天映频道 Celestial Movies" group-title="港澳台",天映频道 Celestial Movies
+https://cdn3.indevs.in/stream/live/typd/
+#EXTINF:-1 tvg-name="Astro AEC" group-title="港澳台",Astro AEC
+https://cdn3.indevs.in/stream/live/aec/
+#EXTINF:-1 tvg-name="Astro 爱奇艺" group-title="港澳台",Astro 爱奇艺
+https://cdn3.indevs.in/stream/live/iqiyi/
+#EXTINF:-1 tvg-name="Astro 欢喜台" group-title="港澳台",Astro 欢喜台
+https://cdn3.indevs.in/stream/live/hxt/
+#EXTINF:-1 tvg-name="Astro AOD" group-title="港澳台",Astro AOD
+https://cdn3.indevs.in/stream/live/aod/
+#EXTINF:-1 tvg-name="寰宇新闻台" group-title="港澳台",寰宇新闻台
 https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+#EXTINF:-1 tvg-name="非凡新闻台" group-title="港澳台",非凡新闻台
+http://167.88.62.43:64018/0.ts
+#EXTINF:-1 tvg-name="中视菁采台" group-title="港澳台",中视菁采台
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1 tvg-name="原住民族电视台 TITV" group-title="港澳台",原住民族电视台 TITV
+https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-name="明珠台 Pearl (TVB)" group-title="港澳台-易卡",明珠台 Pearl (TVB)
+http://120.238.94.82:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="TVBS 亚洲台" group-title="港澳台-易卡",TVBS 亚洲台
+http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+#EXTINF:-1 tvg-name="TVBS 新闻台" group-title="港澳台-易卡",TVBS 新闻台
+http://38.64.72.148/hls/modn/list/4027/chunklist0.m3u8
+#EXTINF:-1 tvg-name="台视新闻 HD TTV News" group-title="港澳台-易卡",台视新闻 HD TTV News
+http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1 tvg-name="民视新闻台 FTV News" group-title="港澳台-易卡",民视新闻台 FTV News
+http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
+#EXTINF:-1 tvg-name="华视教育文化 HMTV" group-title="港澳台-易卡",华视教育文化 HMTV
+http://38.64.72.148/hls/modn/list/4025/chunklist0.m3u8
+#EXTINF:-1 tvg-name="中旺电视 ZWTV" group-title="港澳台-易卡",中旺电视 ZWTV
+http://38.64.72.148/hls/modn/list/4010/chunklist0.m3u8
+#EXTINF:-1 tvg-name="大立电视 Dali TV" group-title="港澳台-易卡",大立电视 Dali TV
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-name="Al Jazeera English" group-title="国际新闻",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-name="Al Jazeera Arabic" group-title="国际新闻",Al Jazeera Arabic
