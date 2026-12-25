@@ -1,7 +1,7 @@
 {
  "channels": [
   {
-   "name": "CCTV-1 综合（测）",
+   "name": "CCTV-1 综合",
    "group": "央视",
    "urls": [
     "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
