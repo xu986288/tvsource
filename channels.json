@@ -392,8 +392,7 @@
    "name": "中天新闻台",
    "group": "港澳台",
    "urls": [
-    "http://111.0.115.129:8081/live/222ztxw.m3u8",
-    "http://111.0.115.129:8081/live/000ztxw.m3u8",
+    "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8",
     "http://dev.sugonedu.com:8081/live/999ztxw.m3u8"
    ],
    "num": 40
@@ -402,9 +401,8 @@
    "name": "中天综合台",
    "group": "港澳台",
    "urls": [
-    "http://111.0.115.129:8081/live/222ztxw.m3u8",
-    "http://dev.sugonedu.com:8081/live/999ztxw.m3u8",
-    "https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8"
+    "https://hrtv.118138.xyz/hr/5Lit5aSp57u85ZCI.m3u8",
+    "http://dev.sugonedu.com:8081/live/999ztxw.m3u8"
    ],
    "num": 41
   },
