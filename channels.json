@@ -1,1764 +1,1770 @@
 {
- "ver": 2026122627,
- "channels": [
-  {
-   "name": "CCTV-1 综合",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
-    "http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 1,
-   "epg": "CCTV1",
-   "ff": [
-    359,
-    2565
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "CCTV-2 财经",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8?p=GITV&area=GD_CUCC"
-   ],
-   "num": 2,
-   "epg": "CCTV2",
-   "ff": [
-    256,
-    273
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-3 综艺",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
-   ],
-   "num": 3,
-   "epg": "CCTV3",
-   "ff": [
-    160,
-    234
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-4 中文国际",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
-   ],
-   "num": 4,
-   "epg": "CCTV4",
-   "ff": [
-    169,
-    243
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-5 体育",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8"
-   ],
-   "num": 5,
-   "epg": "CCTV5",
-   "ff": [
-    188,
-    301
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-6 电影",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
-   ],
-   "num": 6,
-   "epg": "CCTV6",
-   "ff": [
-    225,
-    261
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-7 国防军事",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
-   ],
-   "num": 7,
-   "epg": "CCTV7",
-   "ff": [
-    177,
-    207
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-8 电视剧",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8?p=GITV&area=GD_CUCC"
-   ],
-   "num": 8,
-   "epg": "CCTV8",
-   "ff": [
-    179,
-    191
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-9 纪录",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8"
-   ],
-   "num": 9,
-   "epg": "CCTV9",
-   "ff": [
-    170,
-    302
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-10 科教",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8?p=GITV&area=GD_CUCC"
-   ],
-   "num": 10,
-   "epg": "CCTV10",
-   "ff": [
-    168,
-    314
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-11 戏曲",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
-   ],
-   "num": 11,
-   "epg": "CCTV11",
-   "ff": [
-    195,
-    209
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-12 社会与法",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8?p=GITV&area=GD_CUCC"
-   ],
-   "num": 12,
-   "epg": "CCTV12",
-   "ff": [
-    212,
-    227
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-13 新闻",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
-   ],
-   "num": 13,
-   "epg": "CCTV13",
-   "ff": [
-    171,
-    176
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-14 少儿",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8"
-   ],
-   "num": 14,
-   "epg": "CCTV14",
-   "ff": [
-    260,
-    270
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-15 音乐",
-   "group": "央视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8?p=GITV&area=GD_CUCC"
-   ],
-   "num": 15,
-   "epg": "CCTV15",
-   "ff": [
-    156,
-    258
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CCTV-17 农业农村",
-   "group": "央视",
-   "urls": [
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8?p=GITV&area=GD_CUCC",
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8"
-   ],
-   "num": 16,
-   "epg": "CCTV17",
-   "ff": [
-    171,
-    215
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "TVB Plus",
-   "group": "港澳台",
-   "urls": [
-    "http://112.92.129.96:9898/hls/110/index.m3u8",
-    "http://167.88.62.43:64012/0.ts"
-   ],
-   "num": 17,
-   "epg": null,
-   "ff": [
-    517,
-    1811
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A",
-    "TS裸·H.264/AAC"
-   ]
-  },
-  {
-   "name": "翡翠台 TVB Jade",
-   "group": "港澳台",
-   "urls": [
-    "http://120.234.44.98:18180/TV00000000000000000032@HHZT",
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
-   ],
-   "num": 18,
-   "epg": null,
-   "ff": [
-    252,
-    1437
-   ],
-   "ci": [
-    "TS裸·H.264/AAC",
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "TVB 星河",
-   "group": "港澳台",
-   "urls": [
-    "http://112.92.129.96:9898/hls/122/index.m3u8"
-   ],
-   "num": 19,
-   "ff": [
-    1755
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "凤凰卫视资讯台",
-   "group": "港澳台",
-   "urls": [
-    "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv"
-   ],
-   "num": 20,
-   "epg": null,
-   "ff": [
-    3801
-   ],
-   "ci": [
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "凤凰卫视中文台",
-   "group": "港澳台",
-   "urls": [
-    "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv"
-   ],
-   "num": 21,
-   "epg": null,
-   "ff": [
-    1673
-   ],
-   "ci": [
-    "FLV·?"
-   ]
-  },
-  {
-   "num": 22,
-   "name": "澳門蓮花衛視",
-   "group": "港澳台",
-   "urls": [
-    "https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?auth_key=2112750461-cccc1d5e828e4545b4f73984fd7cfd93-0-c6b7672605dd075100bbe7c59b37cba7"
-   ],
-   "ff": [
-    403
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CGNTV 中文台",
-   "group": "港澳台",
-   "urls": [
-    "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8"
-   ],
-   "num": 23,
-   "epg": null,
-   "ff": [
-    1568
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "原住民族电视台",
-   "group": "港澳台",
-   "urls": [
-    "https://streamipcfapp.akamaized.net/live/_definst_/live_720/chunklist_b1500.m3u8"
-   ],
-   "num": 24,
-   "epg": null,
-   "ff": [
-    2633
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "无线新闻 TVB News",
-   "group": "港澳台",
-   "urls": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
-   ],
-   "num": 25,
-   "epg": null,
-   "ff": [
-    1731
-   ],
-   "ci": [
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "ViuTV 香港",
-   "group": "港澳台",
-   "urls": [
-    "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv"
-   ],
-   "num": 26,
-   "ff": [
-    1566
-   ],
-   "ci": [
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "凤凰卫视香港台",
-   "group": "港澳台",
-   "urls": [
-    "http://120.234.44.98:18180/TV00000000000000000024@HHZT",
-    "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv"
-   ],
-   "num": 27,
-   "epg": null,
-   "ff": [
-    330,
-    414
-   ],
-   "ci": [
-    "TS裸·H.264/AAC",
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "NewsWorld 英语新闻（TRT World）",
-   "group": "港澳台",
-   "urls": [
-    "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01076-lightning-newsworld-rakutenus/cb553d1c7b6c678d9fd43d67d1ef42a0da244ae72b43cb3671aa4a9575d16300d7da8db0f248f168429d1fcc75036d030961ce4a8f615792887eb550352a16699399b27bc49c140fb58d5e2d78e17f4a559c722fef1dacf1d793782bab7fd05a0d1ae6081c3958ef9c3a8ded8608b220bf0e6ad2fcf751234d584ba7856ac4a4cc27f8290f34a845006c504790712997987fb89745ea9fb703cf1dd12ea04df7bccaa3b56cf199927da949b06449742b7fafac5adc9a13e694c8394bfc0b484c7c00b143f27fadec3f217e5ce9f27cf0c9941fafe93de9da1d6f/57/1920x1080_4716800/index.m3u8",
-    "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-    "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
-    "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
-   ],
-   "num": 28,
-   "epg": null,
-   "ff": [
-    1942,
-    3094,
-    4057,
-    4175
-   ],
-   "ci": [
-    "HLS·?",
-    "HLS·?",
-    "HLS·?",
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "寰宇新闻台",
-   "group": "港澳台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8"
-   ],
-   "num": 29,
-   "ff": [
-    931
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "东森新闻台",
-   "group": "港澳台",
-   "urls": [
-    "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369",
-    "https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8",
-    "https://my5353.com/dsxw"
-   ],
-   "num": 30,
-   "ff": [
-    3021,
-    3168,
-    3495
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC",
-    "TS裸·?"
-   ]
-  },
-  {
-   "name": "民视新闻台 FTV News",
-   "group": "港澳台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
-    "https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8"
-   ],
-   "num": 31,
-   "epg": null,
-   "ff": [
-    783,
-    1140
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "台视新闻 HD TTV News",
-   "group": "港澳台",
-   "urls": [
-    "https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8"
-   ],
-   "num": 32,
-   "epg": null,
-   "ff": [
-    1643
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "天映频道 Celestial Movies",
-   "group": "港澳台",
-   "urls": [],
-   "num": 33,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "num": 34,
-   "group": "港澳台",
-   "name": "民视无线台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8"
-   ],
-   "logo": "",
-   "ff": [
-    1149
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 35,
-   "group": "港澳台",
-   "name": "华视新闻台",
-   "urls": [],
-   "logo": "",
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "num": 36,
-   "group": "港澳台",
-   "name": "三立台湾台",
-   "urls": [],
-   "logo": "",
-   "nosource": 1,
-   "ff": [],
-   "ci": []
-  },
-  {
-   "num": 37,
-   "group": "港澳台",
-   "name": "中天娱乐台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8"
-   ],
-   "logo": "",
-   "ff": [
-    1207
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "num": 38,
-   "group": "港澳台",
-   "name": "东森综合台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8"
-   ],
-   "logo": "",
-   "ff": [
-    2296
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 39,
-   "group": "港澳台",
-   "name": "澳视澳门台",
-   "urls": [],
-   "logo": "",
-   "nosource": 1,
-   "ff": [],
-   "ci": []
-  },
-  {
-   "name": "中天新闻台",
-   "group": "港澳台",
-   "urls": [
-    "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8"
-   ],
-   "num": 40,
-   "ff": [
-    1412
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "中天综合台",
-   "group": "港澳台",
-   "urls": [],
-   "num": 41,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "num": 42,
-   "name": "江苏卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8"
-   ],
-   "ff": [
-    254
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 43,
-   "name": "重庆卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8"
-   ],
-   "ff": [
-    256
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 44,
-   "name": "天津卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8"
-   ],
-   "ff": [
-    209
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "浙江卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8",
-    "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8"
-   ],
-   "num": 45,
-   "epg": "浙江卫视",
-   "ff": [
-    187,
-    236
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 46,
-   "name": "山西卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8"
-   ],
-   "ff": [
-    304
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "甘肃卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
-    "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
-   ],
-   "num": 47,
-   "epg": "甘肃卫视",
-   "ff": [
-    221,
-    413
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 48,
-   "name": "江西卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8"
-   ],
-   "ff": [
-    192
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 49,
-   "name": "河北卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8"
-   ],
-   "ff": [
-    306
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "吉林卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8"
-   ],
-   "num": 50,
-   "epg": "吉林卫视",
-   "ff": [
-    216
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 51,
-   "name": "北京卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8"
-   ],
-   "ff": [
-    333
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 52,
-   "name": "云南卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
-   ],
-   "ff": [
-    187
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 53,
-   "name": "辽宁卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8"
-   ],
-   "ff": [
-    232
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "广西卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8"
-   ],
-   "num": 54,
-   "epg": "广西卫视",
-   "ff": [
-    216
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 55,
-   "name": "河南卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
-   ],
-   "ff": [
-    219
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "海南卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
-    "http://183.11.239.36:808/hls/124/index.m3u8"
-   ],
-   "num": 56,
-   "epg": "海南卫视",
-   "ff": [
-    361,
-    1797
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "东南卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8"
-   ],
-   "num": 57,
-   "epg": "东南卫视",
-   "ff": [
-    314
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 58,
-   "name": "湖北卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8"
-   ],
-   "ff": [
-    174
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 59,
-   "name": "四川卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8"
-   ],
-   "ff": [
-    327
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 60,
-   "name": "安徽卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8"
-   ],
-   "ff": [
-    194
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 61,
-   "name": "黑龙江卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
-   ],
-   "ff": [
-    362
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "湖南卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8",
-    "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
-   ],
-   "num": 62,
-   "epg": "湖南卫视",
-   "ff": [
-    193,
-    275
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.265/AAC"
-   ]
-  },
-  {
-   "name": "山东卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
-    "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
-   ],
-   "num": 63,
-   "epg": "山东卫视",
-   "ff": [
-    162,
-    214
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 64,
-   "name": "贵州卫视",
-   "group": "卫视",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8"
-   ],
-   "ff": [
-    310
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "东方卫视",
-   "group": "卫视",
-   "urls": [
-    "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-    "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
-   ],
-   "num": 65,
-   "epg": "东方卫视",
-   "ff": [
-    374,
-    439
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "东方卫视 4K",
-   "group": "卫视",
-   "urls": [
-    "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-    "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
-   ],
-   "num": 66,
-   "epg": "东方卫视",
-   "ff": [
-    255,
-    333
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "兵团卫视",
-   "group": "卫视",
-   "urls": [
-    "http://183.11.239.36:808/hls/7/index.m3u8"
-   ],
-   "num": 67,
-   "epg": "兵团卫视",
-   "ff": [
-    392
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "内蒙古卫视",
-   "group": "卫视",
-   "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
-   ],
-   "num": 68,
-   "epg": "内蒙古卫视",
-   "ff": [
-    405,
-    514
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "农林卫视",
-   "group": "卫视",
-   "urls": [
-    "http://38.75.136.137:98/gslb/dsdqpub/snnl.m3u8?auth=testpub",
-    "http://173.208.212.130:8181/720p/snnl.m3u8",
-    "http://222.90.21.30:9901/hls/66/index.m3u8"
-   ],
-   "num": 69,
-   "ff": [
-    2938,
-    3212,
-    4068
-   ],
-   "ci": [
-    "HLS·?",
-    "HLS·?",
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "厦门卫视",
-   "group": "卫视",
-   "urls": [
-    "http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 70,
-   "epg": "厦门卫视",
-   "ff": [
-    2049
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "宁夏卫视",
-   "group": "卫视",
-   "urls": [],
-   "num": 71,
-   "epg": "宁夏卫视",
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "延边卫视",
-   "group": "卫视",
-   "urls": [
-    "http://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-    "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
-    "https://srs.iyb983.cn/video/CYS/index.m3u8"
-   ],
-   "num": 72,
-   "ff": [
-    361,
-    380,
-    532
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC",
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "新疆卫视",
-   "group": "卫视",
-   "urls": [
-    "http://218.84.12.186:8001/hls/main/playlist.m3u8"
-   ],
-   "num": 73,
-   "epg": "新疆卫视",
-   "ff": [
-    1904
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "江苏卫视 4K",
-   "group": "卫视",
-   "urls": [],
-   "num": 74,
-   "epg": "江苏卫视",
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "西藏卫视",
-   "group": "卫视",
-   "urls": [],
-   "num": 75,
-   "epg": "西藏卫视",
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "金鹰卡通",
-   "group": "卫视",
-   "urls": [
-    "http://111.196.133.116:20000/rtp/239.3.1.51:9252",
-    "http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0",
-    "http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 76,
-   "epg": "金鹰卡通",
-   "ff": [
-    440,
-    1108,
-    2251
-   ],
-   "ci": [
-    "TS裸·H.264/MPEG1-A",
-    "HLS·H.264/AAC",
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "name": "青海卫视",
-   "group": "卫视",
-   "urls": [
-    "http://111.61.236.247:9081/hls/49/index.m3u8"
-   ],
-   "num": 77,
-   "epg": "青海卫视",
-   "ff": [
-    768
-   ],
-   "ci": [
-    "HLS·H.264/MPEG1-A"
-   ]
-  },
-  {
-   "num": 78,
-   "name": "广东卫视",
-   "group": "广东",
-   "urls": [
-    "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8"
-   ],
-   "ff": [
-    229
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 79,
-   "name": "深圳卫视",
-   "group": "广东",
-   "urls": [
-    "https://livepull-tcyzb.sztv.com.cn/4KBack.m3u8"
-   ],
-   "ff": [
-    491
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "东莞新闻综合",
-   "group": "广东",
-   "urls": [
-    "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
-   ],
-   "num": 80,
-   "ff": [
-    332
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "南国都市频道",
-   "group": "广东",
-   "urls": [
-    "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4"
-   ],
-   "num": 81,
-   "ff": [
-    377
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "广东少儿频道",
-   "group": "广东",
-   "urls": [],
-   "num": 82,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "广东民生频道",
-   "group": "广东",
-   "urls": [],
-   "num": 83,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "广州新闻频道",
-   "group": "广东",
-   "urls": [
-    "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3"
-   ],
-   "num": 84,
-   "ff": [
-    320
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "广州综合频道",
-   "group": "广东",
-   "urls": [
-    "http://tencentplaybusiness.gztv.com/live/zonghes.m3u8"
-   ],
-   "num": 85,
-   "ff": [
-    553
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "番禺综合频道",
-   "group": "广东",
-   "urls": [
-    "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv"
-   ],
-   "num": 86,
-   "ff": [
-    277
-   ],
-   "ci": [
-    "FLV·?"
-   ]
-  },
-  {
-   "name": "CGTN Russian",
-   "group": "国际新闻",
-   "urls": [
-    "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
-   ],
-   "num": 87,
-   "ff": [
-    239
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "num": 88,
-   "name": "CGTN 俄语",
-   "group": "国际新闻",
-   "urls": [
-    "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
-   ],
-   "ff": [
-    186
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CGTN French",
-   "group": "国际新闻",
-   "urls": [
-    "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8"
-   ],
-   "num": 89,
-   "ff": [
-    191
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CGTN Spanish",
-   "group": "国际新闻",
-   "urls": [
-    "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
-   ],
-   "num": 90,
-   "ff": [
-    249
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "Rai News 24",
-   "group": "国际新闻",
-   "urls": [
-    "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
-   ],
-   "num": 91,
-   "ff": [
-    1746
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "CGTN Arabic",
-   "group": "国际新闻",
-   "urls": [
-    "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8"
-   ],
-   "num": 92,
-   "ff": [
-    244
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CGTN Documentary",
-   "group": "国际新闻",
-   "urls": [
-    "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"
-   ],
-   "num": 93,
-   "ff": [
-    344
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "CGTN",
-   "group": "国际新闻",
-   "urls": [
-    "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
-    "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
-   ],
-   "num": 94,
-   "ff": [
-    612,
-    1686
-   ],
-   "ci": [
-    "HLS·H.264/AAC",
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "WION",
-   "group": "国际新闻",
-   "urls": [
-    "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
-   ],
-   "num": 95,
-   "ff": [
-    492
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "Arirang",
-   "group": "国际新闻",
-   "urls": [
-    "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8"
-   ],
-   "num": 96,
-   "ff": [
-    2207
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "CNN",
-   "group": "国际新闻",
-   "urls": [
-    "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
-   ],
-   "num": 97,
-   "ff": [
-    2641
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "Al Jazeera English",
-   "group": "国际新闻",
-   "urls": [
-    "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
-   ],
-   "num": 98,
-   "ff": [
-    2807
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "Al Jazeera Arabic",
-   "group": "国际新闻",
-   "urls": [
-    "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"
-   ],
-   "num": 99,
-   "ff": [
-    1499
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "NBC News NOW",
-   "group": "国际新闻",
-   "urls": [
-    "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
-   ],
-   "num": 100,
-   "ff": [
-    3119
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "NHK World-Japan",
-   "group": "国际新闻",
-   "urls": [
-    "https://cdn.pishow.tv/ott/live/455/master.m3u8"
-   ],
-   "num": 101,
-   "ff": [
-    2050
-   ],
-   "ci": [
-    "HLS·H.264"
-   ]
-  },
-  {
-   "name": "Reuters",
-   "group": "国际新闻",
-   "urls": [
-    "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8"
-   ],
-   "num": 102,
-   "ff": [
-    1258
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "Euronews English",
-   "group": "国际新闻",
-   "urls": [],
-   "num": 103,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "Global News",
-   "group": "国际新闻",
-   "urls": [
-    "https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8"
-   ],
-   "num": 104,
-   "ff": [
-    1857
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "RT Documentary",
-   "group": "国际新闻",
-   "urls": [
-    "https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8"
-   ],
-   "num": 105,
-   "ff": [
-    3813
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "CNBC UK",
-   "group": "国际新闻",
-   "urls": [
-    "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
-   ],
-   "num": 106,
-   "ff": [
-    1818
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "NEWSMAX",
-   "group": "国际新闻",
-   "urls": [
-    "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/3.m3u8"
-   ],
-   "num": 107,
-   "ff": [
-    1860
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "One American News",
-   "group": "国际新闻",
-   "urls": [
-    "https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8"
-   ],
-   "num": 108,
-   "ff": [
-    1176
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "Sky News",
-   "group": "国际新闻",
-   "urls": [
-    "https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8"
-   ],
-   "num": 109,
-   "ff": [
-    2796
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "TV Brics",
-   "group": "国际新闻",
-   "urls": [
-    "https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8"
-   ],
-   "num": 110,
-   "ff": [
-    3115
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "BBC News",
-   "group": "国际新闻",
-   "urls": [
-    "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
-   ],
-   "num": 111,
-   "ff": [
-    3282
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "num": 112,
-   "name": "CGTN 阿语",
-   "group": "国际新闻",
-   "urls": [
-    "https://0472.org/hls/cgtna.m3u8"
-   ],
-   "ff": [
-    993
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "RT News",
-   "group": "国际新闻",
-   "urls": [
-    "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8"
-   ],
-   "num": 113,
-   "ff": [
-    3868
-   ],
-   "ci": [
-    "HLS·?"
-   ]
-  },
-  {
-   "name": "港台电视31 RTHK",
-   "group": "需海外IP",
-   "urls": [],
-   "num": 114,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "港台电视32 RTHK",
-   "group": "需海外IP",
-   "urls": [],
-   "num": 115,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "港台电视33 RTHK",
-   "group": "需海外IP",
-   "urls": [],
-   "num": 116,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "港台电视34 RTHK",
-   "group": "需海外IP",
-   "urls": [],
-   "num": 117,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "港台电视35 RTHK",
-   "group": "需海外IP",
-   "urls": [],
-   "num": 118,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
-   "name": "黄金翡翠 Golden Jade",
-   "group": "需港澳IP",
-   "urls": [],
-   "num": 119,
-   "epg": null,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  }
- ]
+  "ver": 2026122628,
+  "channels": [
+    {
+      "name": "CCTV-1 综合",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8",
+        "http://223.78.65.165:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "num": 1,
+      "epg": "CCTV1",
+      "ff": [
+        359,
+        2565
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "CCTV-2 财经",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8?p=GITV&area=GD_CUCC"
+      ],
+      "num": 2,
+      "epg": "CCTV2",
+      "ff": [
+        256,
+        273
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
+      ],
+      "num": 3,
+      "epg": "CCTV3",
+      "ff": [
+        160,
+        234
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
+      ],
+      "num": 4,
+      "epg": "CCTV4",
+      "ff": [
+        169,
+        243
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-5 体育",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8"
+      ],
+      "num": 5,
+      "epg": "CCTV5",
+      "ff": [
+        188,
+        301
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-6 电影",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
+      ],
+      "num": 6,
+      "epg": "CCTV6",
+      "ff": [
+        225,
+        261
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
+      ],
+      "num": 7,
+      "epg": "CCTV7",
+      "ff": [
+        177,
+        207
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8?p=GITV&area=GD_CUCC"
+      ],
+      "num": 8,
+      "epg": "CCTV8",
+      "ff": [
+        179,
+        191
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8"
+      ],
+      "num": 9,
+      "epg": "CCTV9",
+      "ff": [
+        170,
+        302
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-10 科教",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8?p=GITV&area=GD_CUCC"
+      ],
+      "num": 10,
+      "epg": "CCTV10",
+      "ff": [
+        168,
+        314
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
+      ],
+      "num": 11,
+      "epg": "CCTV11",
+      "ff": [
+        195,
+        209
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8?p=GITV&area=GD_CUCC"
+      ],
+      "num": 12,
+      "epg": "CCTV12",
+      "ff": [
+        212,
+        227
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
+      ],
+      "num": 13,
+      "epg": "CCTV13",
+      "ff": [
+        171,
+        176
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8"
+      ],
+      "num": 14,
+      "epg": "CCTV14",
+      "ff": [
+        260,
+        270
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "group": "央视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8?p=GITV&area=GD_CUCC"
+      ],
+      "num": 15,
+      "epg": "CCTV15",
+      "ff": [
+        156,
+        258
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "group": "央视",
+      "urls": [
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8?p=GITV&area=GD_CUCC",
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8"
+      ],
+      "num": 16,
+      "epg": "CCTV17",
+      "ff": [
+        171,
+        215
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "TVB Plus",
+      "group": "港澳台",
+      "urls": [
+        "http://112.92.129.96:9898/hls/110/index.m3u8",
+        "http://167.88.62.43:64012/0.ts"
+      ],
+      "num": 17,
+      "epg": null,
+      "ff": [
+        517,
+        1811
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A",
+        "TS裸·H.264/AAC"
+      ]
+    },
+    {
+      "name": "翡翠台 TVB Jade",
+      "group": "港澳台",
+      "urls": [
+        "http://120.234.44.98:18180/TV00000000000000000032@HHZT",
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv"
+      ],
+      "num": 18,
+      "epg": null,
+      "ff": [
+        252,
+        1437
+      ],
+      "ci": [
+        "TS裸·H.264/AAC",
+        "FLV·?"
+      ]
+    },
+    {
+      "name": "TVB 星河",
+      "group": "港澳台",
+      "urls": [
+        "http://112.92.129.96:9898/hls/122/index.m3u8"
+      ],
+      "num": 19,
+      "ff": [
+        1755
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "凤凰卫视资讯台",
+      "group": "港澳台",
+      "urls": [
+        "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
+        "https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8"
+      ],
+      "num": 20,
+      "epg": null,
+      "ff": [
+        3801,
+        "N"
+      ],
+      "ci": [
+        "FLV·?",
+        "HLS·H.264/AAC(历史实测出画,近两次未出)"
+      ]
+    },
+    {
+      "name": "凤凰卫视中文台",
+      "group": "港澳台",
+      "urls": [
+        "http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv"
+      ],
+      "num": 21,
+      "epg": null,
+      "ff": [
+        1673
+      ],
+      "ci": [
+        "FLV·?"
+      ]
+    },
+    {
+      "num": 22,
+      "name": "澳門蓮花衛視",
+      "group": "港澳台",
+      "urls": [
+        "https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?auth_key=2112750461-cccc1d5e828e4545b4f73984fd7cfd93-0-c6b7672605dd075100bbe7c59b37cba7"
+      ],
+      "ff": [
+        403
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CGNTV 中文台",
+      "group": "港澳台",
+      "urls": [
+        "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8"
+      ],
+      "num": 23,
+      "epg": null,
+      "ff": [
+        1568
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "原住民族电视台",
+      "group": "港澳台",
+      "urls": [
+        "https://streamipcfapp.akamaized.net/live/_definst_/live_720/chunklist_b1500.m3u8"
+      ],
+      "num": 24,
+      "epg": null,
+      "ff": [
+        2633
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "无线新闻 TVB News",
+      "group": "港澳台",
+      "urls": [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv"
+      ],
+      "num": 25,
+      "epg": null,
+      "ff": [
+        1731
+      ],
+      "ci": [
+        "FLV·?"
+      ]
+    },
+    {
+      "name": "ViuTV 香港",
+      "group": "港澳台",
+      "urls": [
+        "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv"
+      ],
+      "num": 26,
+      "ff": [
+        1566
+      ],
+      "ci": [
+        "FLV·?"
+      ]
+    },
+    {
+      "name": "凤凰卫视香港台",
+      "group": "港澳台",
+      "urls": [
+        "http://120.234.44.98:18180/TV00000000000000000024@HHZT",
+        "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv",
+        "https://hrtv.118138.xyz/hr/5aaZ5riv.m3u8"
+      ],
+      "num": 27,
+      "epg": null,
+      "ff": [
+        330,
+        414,
+        "N"
+      ],
+      "ci": [
+        "TS裸·H.264/AAC",
+        "FLV·?",
+        "HLS·H.264/AAC(历史实测出画,近两次未出)"
+      ]
+    },
+    {
+      "name": "NewsWorld 英语新闻（TRT World）",
+      "group": "港澳台",
+      "urls": [
+        "https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01076-lightning-newsworld-rakutenus/cb553d1c7b6c678d9fd43d67d1ef42a0da244ae72b43cb3671aa4a9575d16300d7da8db0f248f168429d1fcc75036d030961ce4a8f615792887eb550352a16699399b27bc49c140fb58d5e2d78e17f4a559c722fef1dacf1d793782bab7fd05a0d1ae6081c3958ef9c3a8ded8608b220bf0e6ad2fcf751234d584ba7856ac4a4cc27f8290f34a845006c504790712997987fb89745ea9fb703cf1dd12ea04df7bccaa3b56cf199927da949b06449742b7fafac5adc9a13e694c8394bfc0b484c7c00b143f27fadec3f217e5ce9f27cf0c9941fafe93de9da1d6f/57/1920x1080_4716800/index.m3u8",
+        "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+        "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
+        "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
+      ],
+      "num": 28,
+      "epg": null,
+      "ff": [
+        1942,
+        3094,
+        4057,
+        4175
+      ],
+      "ci": [
+        "HLS·?",
+        "HLS·?",
+        "HLS·?",
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "寰宇新闻台",
+      "group": "港澳台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8"
+      ],
+      "num": 29,
+      "ff": [
+        931
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "东森新闻台",
+      "group": "港澳台",
+      "urls": [
+        "http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369",
+        "https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8",
+        "https://my5353.com/dsxw"
+      ],
+      "num": 30,
+      "ff": [
+        3021,
+        3168,
+        3495
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC",
+        "TS裸·?"
+      ]
+    },
+    {
+      "name": "民视新闻台 FTV News",
+      "group": "港澳台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8",
+        "https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8"
+      ],
+      "num": 31,
+      "epg": null,
+      "ff": [
+        783,
+        1140
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "台视新闻 HD TTV News",
+      "group": "港澳台",
+      "urls": [
+        "https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8"
+      ],
+      "num": 32,
+      "epg": null,
+      "ff": [
+        1643
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "天映频道 Celestial Movies",
+      "group": "港澳台",
+      "urls": [],
+      "num": 33,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "num": 34,
+      "group": "港澳台",
+      "name": "民视无线台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8"
+      ],
+      "logo": "",
+      "ff": [
+        1149
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 35,
+      "group": "港澳台",
+      "name": "华视新闻台",
+      "urls": [],
+      "logo": "",
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "num": 36,
+      "group": "港澳台",
+      "name": "三立台湾台",
+      "urls": [],
+      "logo": "",
+      "nosource": 1,
+      "ff": [],
+      "ci": []
+    },
+    {
+      "num": 37,
+      "group": "港澳台",
+      "name": "中天娱乐台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8"
+      ],
+      "logo": "",
+      "ff": [
+        1207
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "num": 38,
+      "group": "港澳台",
+      "name": "东森综合台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8"
+      ],
+      "logo": "",
+      "ff": [
+        2296
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 39,
+      "group": "港澳台",
+      "name": "澳视澳门台",
+      "urls": [],
+      "logo": "",
+      "nosource": 1,
+      "ff": [],
+      "ci": []
+    },
+    {
+      "name": "中天新闻台",
+      "group": "港澳台",
+      "urls": [
+        "https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8"
+      ],
+      "num": 40,
+      "ff": [
+        1412
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "中天综合台",
+      "group": "港澳台",
+      "urls": [],
+      "num": 41,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "num": 42,
+      "name": "江苏卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8"
+      ],
+      "ff": [
+        254
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 43,
+      "name": "重庆卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8"
+      ],
+      "ff": [
+        256
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 44,
+      "name": "天津卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8"
+      ],
+      "ff": [
+        209
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "浙江卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8",
+        "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8"
+      ],
+      "num": 45,
+      "epg": "浙江卫视",
+      "ff": [
+        187,
+        236
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 46,
+      "name": "山西卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8"
+      ],
+      "ff": [
+        304
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "甘肃卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8",
+        "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
+      ],
+      "num": 47,
+      "epg": "甘肃卫视",
+      "ff": [
+        221,
+        413
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 48,
+      "name": "江西卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8"
+      ],
+      "ff": [
+        192
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 49,
+      "name": "河北卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8"
+      ],
+      "ff": [
+        306
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "吉林卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8"
+      ],
+      "num": 50,
+      "epg": "吉林卫视",
+      "ff": [
+        216
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 51,
+      "name": "北京卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8"
+      ],
+      "ff": [
+        333
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 52,
+      "name": "云南卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
+      ],
+      "ff": [
+        187
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 53,
+      "name": "辽宁卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8"
+      ],
+      "ff": [
+        232
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "广西卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8"
+      ],
+      "num": 54,
+      "epg": "广西卫视",
+      "ff": [
+        216
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 55,
+      "name": "河南卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8"
+      ],
+      "ff": [
+        219
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "海南卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8",
+        "http://183.11.239.36:808/hls/124/index.m3u8"
+      ],
+      "num": 56,
+      "epg": "海南卫视",
+      "ff": [
+        361,
+        1797
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "东南卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8"
+      ],
+      "num": 57,
+      "epg": "东南卫视",
+      "ff": [
+        314
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 58,
+      "name": "湖北卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8"
+      ],
+      "ff": [
+        174
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 59,
+      "name": "四川卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8"
+      ],
+      "ff": [
+        327
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 60,
+      "name": "安徽卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8"
+      ],
+      "ff": [
+        194
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 61,
+      "name": "黑龙江卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
+      ],
+      "ff": [
+        362
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "湖南卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8",
+        "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
+      ],
+      "num": 62,
+      "epg": "湖南卫视",
+      "ff": [
+        193,
+        275
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.265/AAC"
+      ]
+    },
+    {
+      "name": "山东卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
+      ],
+      "num": 63,
+      "epg": "山东卫视",
+      "ff": [
+        162,
+        214
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 64,
+      "name": "贵州卫视",
+      "group": "卫视",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8"
+      ],
+      "ff": [
+        310
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "东方卫视",
+      "group": "卫视",
+      "urls": [
+        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+        "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
+      ],
+      "num": 65,
+      "epg": "东方卫视",
+      "ff": [
+        374,
+        439
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "东方卫视 4K",
+      "group": "卫视",
+      "urls": [
+        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+        "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
+      ],
+      "num": 66,
+      "epg": "东方卫视",
+      "ff": [
+        255,
+        333
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "兵团卫视",
+      "group": "卫视",
+      "urls": [
+        "http://183.11.239.36:808/hls/7/index.m3u8"
+      ],
+      "num": 67,
+      "epg": "兵团卫视",
+      "ff": [
+        392
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "内蒙古卫视",
+      "group": "卫视",
+      "urls": [
+        "http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+      ],
+      "num": 68,
+      "epg": "内蒙古卫视",
+      "ff": [
+        405,
+        514
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "农林卫视",
+      "group": "卫视",
+      "urls": [
+        "http://38.75.136.137:98/gslb/dsdqpub/snnl.m3u8?auth=testpub",
+        "http://173.208.212.130:8181/720p/snnl.m3u8",
+        "http://222.90.21.30:9901/hls/66/index.m3u8"
+      ],
+      "num": 69,
+      "ff": [
+        2938,
+        3212,
+        4068
+      ],
+      "ci": [
+        "HLS·?",
+        "HLS·?",
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "厦门卫视",
+      "group": "卫视",
+      "urls": [
+        "http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "num": 70,
+      "epg": "厦门卫视",
+      "ff": [
+        2049
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "宁夏卫视",
+      "group": "卫视",
+      "urls": [],
+      "num": 71,
+      "epg": "宁夏卫视",
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "延边卫视",
+      "group": "卫视",
+      "urls": [
+        "http://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+        "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
+        "https://srs.iyb983.cn/video/CYS/index.m3u8"
+      ],
+      "num": 72,
+      "ff": [
+        361,
+        380,
+        532
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC",
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "新疆卫视",
+      "group": "卫视",
+      "urls": [
+        "http://218.84.12.186:8001/hls/main/playlist.m3u8"
+      ],
+      "num": 73,
+      "epg": "新疆卫视",
+      "ff": [
+        1904
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "江苏卫视 4K",
+      "group": "卫视",
+      "urls": [],
+      "num": 74,
+      "epg": "江苏卫视",
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "西藏卫视",
+      "group": "卫视",
+      "urls": [],
+      "num": 75,
+      "epg": "西藏卫视",
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "金鹰卡通",
+      "group": "卫视",
+      "urls": [
+        "http://111.196.133.116:20000/rtp/239.3.1.51:9252",
+        "http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "num": 76,
+      "epg": "金鹰卡通",
+      "ff": [
+        440,
+        1108,
+        2251
+      ],
+      "ci": [
+        "TS裸·H.264/MPEG1-A",
+        "HLS·H.264/AAC",
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "name": "青海卫视",
+      "group": "卫视",
+      "urls": [
+        "http://111.61.236.247:9081/hls/49/index.m3u8"
+      ],
+      "num": 77,
+      "epg": "青海卫视",
+      "ff": [
+        768
+      ],
+      "ci": [
+        "HLS·H.264/MPEG1-A"
+      ]
+    },
+    {
+      "num": 78,
+      "name": "广东卫视",
+      "group": "广东",
+      "urls": [
+        "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8"
+      ],
+      "ff": [
+        229
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 79,
+      "name": "深圳卫视",
+      "group": "广东",
+      "urls": [
+        "https://livepull-tcyzb.sztv.com.cn/4KBack.m3u8"
+      ],
+      "ff": [
+        491
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "东莞新闻综合",
+      "group": "广东",
+      "urls": [
+        "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
+      ],
+      "num": 80,
+      "ff": [
+        332
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "南国都市频道",
+      "group": "广东",
+      "urls": [
+        "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4"
+      ],
+      "num": 81,
+      "ff": [
+        377
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "广东少儿频道",
+      "group": "广东",
+      "urls": [],
+      "num": 82,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "广东民生频道",
+      "group": "广东",
+      "urls": [],
+      "num": 83,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "广州新闻频道",
+      "group": "广东",
+      "urls": [
+        "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3"
+      ],
+      "num": 84,
+      "ff": [
+        320
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "广州综合频道",
+      "group": "广东",
+      "urls": [
+        "http://tencentplaybusiness.gztv.com/live/zonghes.m3u8"
+      ],
+      "num": 85,
+      "ff": [
+        553
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "番禺综合频道",
+      "group": "广东",
+      "urls": [
+        "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv"
+      ],
+      "num": 86,
+      "ff": [
+        277
+      ],
+      "ci": [
+        "FLV·?"
+      ]
+    },
+    {
+      "name": "CGTN Russian",
+      "group": "国际新闻",
+      "urls": [
+        "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+      ],
+      "num": 87,
+      "ff": [
+        239
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "num": 88,
+      "name": "CGTN 俄语",
+      "group": "国际新闻",
+      "urls": [
+        "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
+      ],
+      "ff": [
+        186
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CGTN French",
+      "group": "国际新闻",
+      "urls": [
+        "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8"
+      ],
+      "num": 89,
+      "ff": [
+        191
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CGTN Spanish",
+      "group": "国际新闻",
+      "urls": [
+        "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
+      ],
+      "num": 90,
+      "ff": [
+        249
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "Rai News 24",
+      "group": "国际新闻",
+      "urls": [
+        "https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8"
+      ],
+      "num": 91,
+      "ff": [
+        1746
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "CGTN Arabic",
+      "group": "国际新闻",
+      "urls": [
+        "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8"
+      ],
+      "num": 92,
+      "ff": [
+        244
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CGTN Documentary",
+      "group": "国际新闻",
+      "urls": [
+        "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8"
+      ],
+      "num": 93,
+      "ff": [
+        344
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "CGTN",
+      "group": "国际新闻",
+      "urls": [
+        "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+        "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8"
+      ],
+      "num": 94,
+      "ff": [
+        612,
+        1686
+      ],
+      "ci": [
+        "HLS·H.264/AAC",
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "WION",
+      "group": "国际新闻",
+      "urls": [
+        "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8"
+      ],
+      "num": 95,
+      "ff": [
+        492
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "Arirang",
+      "group": "国际新闻",
+      "urls": [
+        "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8"
+      ],
+      "num": 96,
+      "ff": [
+        2207
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "CNN",
+      "group": "国际新闻",
+      "urls": [
+        "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
+      ],
+      "num": 97,
+      "ff": [
+        2641
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "Al Jazeera English",
+      "group": "国际新闻",
+      "urls": [
+        "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+      ],
+      "num": 98,
+      "ff": [
+        2807
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "Al Jazeera Arabic",
+      "group": "国际新闻",
+      "urls": [
+        "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"
+      ],
+      "num": 99,
+      "ff": [
+        1499
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "NBC News NOW",
+      "group": "国际新闻",
+      "urls": [
+        "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001"
+      ],
+      "num": 100,
+      "ff": [
+        3119
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "NHK World-Japan",
+      "group": "国际新闻",
+      "urls": [
+        "https://cdn.pishow.tv/ott/live/455/master.m3u8"
+      ],
+      "num": 101,
+      "ff": [
+        2050
+      ],
+      "ci": [
+        "HLS·H.264"
+      ]
+    },
+    {
+      "name": "Reuters",
+      "group": "国际新闻",
+      "urls": [
+        "https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8"
+      ],
+      "num": 102,
+      "ff": [
+        1258
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "Euronews English",
+      "group": "国际新闻",
+      "urls": [],
+      "num": 103,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "Global News",
+      "group": "国际新闻",
+      "urls": [
+        "https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8"
+      ],
+      "num": 104,
+      "ff": [
+        1857
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "RT Documentary",
+      "group": "国际新闻",
+      "urls": [
+        "https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8"
+      ],
+      "num": 105,
+      "ff": [
+        3813
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "CNBC UK",
+      "group": "国际新闻",
+      "urls": [
+        "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
+      ],
+      "num": 106,
+      "ff": [
+        1818
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "NEWSMAX",
+      "group": "国际新闻",
+      "urls": [
+        "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/3.m3u8"
+      ],
+      "num": 107,
+      "ff": [
+        1860
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "One American News",
+      "group": "国际新闻",
+      "urls": [
+        "https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8"
+      ],
+      "num": 108,
+      "ff": [
+        1176
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "Sky News",
+      "group": "国际新闻",
+      "urls": [
+        "https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8"
+      ],
+      "num": 109,
+      "ff": [
+        2796
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "TV Brics",
+      "group": "国际新闻",
+      "urls": [
+        "https://chibrics.mediacdn.ru/cdn/brics/chinese/tracks-v1a1/mono.m3u8"
+      ],
+      "num": 110,
+      "ff": [
+        3115
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "BBC News",
+      "group": "国际新闻",
+      "urls": [
+        "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8"
+      ],
+      "num": 111,
+      "ff": [
+        3282
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "num": 112,
+      "name": "CGTN 阿语",
+      "group": "国际新闻",
+      "urls": [
+        "https://0472.org/hls/cgtna.m3u8"
+      ],
+      "ff": [
+        993
+      ],
+      "ci": [
+        "HLS·H.264/AAC"
+      ]
+    },
+    {
+      "name": "RT News",
+      "group": "国际新闻",
+      "urls": [
+        "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8"
+      ],
+      "num": 113,
+      "ff": [
+        3868
+      ],
+      "ci": [
+        "HLS·?"
+      ]
+    },
+    {
+      "name": "港台电视31 RTHK",
+      "group": "需海外IP",
+      "urls": [],
+      "num": 114,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "港台电视32 RTHK",
+      "group": "需海外IP",
+      "urls": [],
+      "num": 115,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "港台电视33 RTHK",
+      "group": "需海外IP",
+      "urls": [],
+      "num": 116,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "港台电视34 RTHK",
+      "group": "需海外IP",
+      "urls": [],
+      "num": 117,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "港台电视35 RTHK",
+      "group": "需海外IP",
+      "urls": [],
+      "num": 118,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    },
+    {
+      "name": "黄金翡翠 Golden Jade",
+      "group": "需港澳IP",
+      "urls": [],
+      "num": 119,
+      "epg": null,
+      "ff": [],
+      "ci": [],
+      "nosource": 1
+    }
+  ]
 }
