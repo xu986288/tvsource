@@ -1,5 +1,5 @@
 {
- "ver": "2026122807",
+ "ver": "2026122808",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -1127,33 +1127,11 @@
    ]
   },
   {
-   "name": "南国都市频道",
-   "group": "广东",
-   "urls": [
-    "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
-    "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de"
-   ],
-   "num": 81,
-   "ff": [
-    377
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
-   ]
-  },
-  {
-   "name": "广东少儿频道",
-   "group": "广东",
-   "urls": [],
-   "num": 82,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
    "name": "广东民生频道",
    "group": "广东",
-   "urls": [],
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
    "num": 83,
    "ff": [],
    "ci": [],
@@ -1913,14 +1891,6 @@
     "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed"
    ],
    "num": 153
-  },
-  {
-   "name": "广东广州南国都市频道",
-   "group": "广东",
-   "urls": [
-    "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7"
-   ],
-   "num": 154
   },
   {
    "name": "古县综合",
@@ -4631,6 +4601,70 @@
     "http://192.168.10.222:8092/hls/czms/index.m3u8"
    ],
    "num": 492
+  },
+  {
+   "name": "广东体育",
+   "group": "广东",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 493
+  },
+  {
+   "name": "嘉佳卡通",
+   "group": "广东",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 494
+  },
+  {
+   "name": "深圳少儿频道",
+   "group": "广东",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 495
+  },
+  {
+   "name": "深圳电视剧频道",
+   "group": "广东",
+   "urls": [
+    "http://183.11.239.36:808/hls/141/index.m3u8"
+   ],
+   "num": 496
+  },
+  {
+   "name": "梅县综合",
+   "group": "广东地市",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 497
+  },
+  {
+   "name": "惠州综合",
+   "group": "广东地市",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 498
+  },
+  {
+   "name": "肇庆综合",
+   "group": "广东地市",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 499
+  },
+  {
+   "name": "佛山综合",
+   "group": "广东地市",
+   "urls": [
+    "http://120.198.86.186:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0"
+   ],
+   "num": 500
   }
  ]
 }
