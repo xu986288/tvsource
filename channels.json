@@ -1,5 +1,5 @@
 {
- "ver": "2026122808",
+ "ver": "2026122810",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -1127,17 +1127,6 @@
    ]
   },
   {
-   "name": "广东民生频道",
-   "group": "广东",
-   "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 83,
-   "ff": [],
-   "ci": [],
-   "nosource": 1
-  },
-  {
    "name": "广州新闻频道",
    "group": "广东",
    "urls": [
@@ -1630,7 +1619,7 @@
   },
   {
    "name": "汕尾新闻综合",
-   "group": "粤东",
+   "group": "广东",
    "urls": [
     "https://iswtv.swrtv.com/live/xwzhpd.m3u8"
    ],
@@ -4580,7 +4569,7 @@
   },
   {
    "name": "揭阳综合频道",
-   "group": "潮汕",
+   "group": "广东",
    "urls": [
     "http://192.168.10.222:8092/hls/tv/index.m3u8"
    ],
@@ -4588,7 +4577,7 @@
   },
   {
    "name": "潮州综合频道",
-   "group": "潮汕",
+   "group": "广东",
    "urls": [
     "http://192.168.10.222:8092/hls/czzh/index.m3u8"
    ],
@@ -4596,57 +4585,25 @@
   },
   {
    "name": "潮州民生频道",
-   "group": "潮汕",
+   "group": "广东",
    "urls": [
     "http://192.168.10.222:8092/hls/czms/index.m3u8"
    ],
    "num": 492
   },
   {
-   "name": "广东体育",
-   "group": "广东",
-   "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 493
-  },
-  {
-   "name": "嘉佳卡通",
-   "group": "广东",
-   "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 494
-  },
-  {
-   "name": "深圳少儿频道",
-   "group": "广东",
-   "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0"
-   ],
-   "num": 495
-  },
-  {
-   "name": "深圳电视剧频道",
-   "group": "广东",
-   "urls": [
-    "http://183.11.239.36:808/hls/141/index.m3u8"
-   ],
-   "num": 496
-  },
-  {
    "name": "梅县综合",
    "group": "广东地市",
    "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://192.168.10.222:8092/hls/gd1002/index.m3u8"
    ],
    "num": 497
   },
   {
-   "name": "惠州综合",
+   "name": "梅州综合",
    "group": "广东地市",
    "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://192.168.10.222:8092/hls/gd1003/index.m3u8"
    ],
    "num": 498
   },
@@ -4654,7 +4611,7 @@
    "name": "肇庆综合",
    "group": "广东地市",
    "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://192.168.10.222:8092/hls/gd1038/index.m3u8"
    ],
    "num": 499
   },
@@ -4662,7 +4619,7 @@
    "name": "佛山综合",
    "group": "广东地市",
    "urls": [
-    "http://120.198.86.186:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0"
+    "http://192.168.10.222:8092/hls/gd1100/index.m3u8"
    ],
    "num": 500
   }
