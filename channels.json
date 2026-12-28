@@ -1,5 +1,5 @@
 {
- "ver": "2026122811",
+ "ver": "2026122812",
  "channels": [
   {
    "name": "CCTV-1 综合",
@@ -1169,20 +1169,6 @@
    ],
    "ci": [
     "FLV·?"
-   ]
-  },
-  {
-   "name": "CGTN Russian",
-   "group": "国际新闻",
-   "urls": [
-    "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8"
-   ],
-   "num": 87,
-   "ff": [
-    239
-   ],
-   "ci": [
-    "HLS·H.264/AAC"
    ]
   },
   {
